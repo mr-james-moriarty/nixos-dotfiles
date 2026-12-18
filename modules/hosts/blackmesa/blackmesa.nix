@@ -7,7 +7,7 @@
       core_apps
       core
       apps_blackmesa
-      desktop_noctalia
+      desktop
     ];
   };
 }

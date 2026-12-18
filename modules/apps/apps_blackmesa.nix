@@ -17,6 +17,10 @@
         krita
         obs-studio
         firefox
+	      vscodium
+        nautilus
+        prismlauncher
+        
     ];
   };
 }

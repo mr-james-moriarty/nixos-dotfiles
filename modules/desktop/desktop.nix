@@ -1,9 +1,10 @@
 { self, ... }:
 {
-  flake.nixosModules.desktop_noctalia =  {
+  flake.nixosModules.desktop =  {
     imports = with self.nixosModules; [
       mango
       starship
+      noctalia
     ];
   };
 }
