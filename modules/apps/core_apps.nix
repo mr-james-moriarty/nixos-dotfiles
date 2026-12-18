@@ -4,7 +4,7 @@
     imports = with self.nixosModules; [
       zsh
       fastfetch
-      foot
+      ghostty
       git
     ];
     

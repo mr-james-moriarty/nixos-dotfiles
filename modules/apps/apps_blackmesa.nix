@@ -20,7 +20,7 @@
 	      vscodium
         nautilus
         prismlauncher
-        
+        discord
     ];
   };
 }
