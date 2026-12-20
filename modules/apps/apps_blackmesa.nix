@@ -3,6 +3,7 @@
     flake.nixosModules.apps_blackmesa = {pkgs,...}: {
       imports = with self.nixosModules; [
         steam
+        ollama
       ];
       
       environment.systemPackages = with pkgs; [
