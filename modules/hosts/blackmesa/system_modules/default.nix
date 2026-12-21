@@ -1,11 +1,8 @@
 {self,pkgs,...}:
 {
-    flake.nixosModules.apps_blackmesa = {pkgs,...}: {
-      imports = with self.nixosModules; [
-        steam
-        ollama
-      ];
-      
+    flake.nixosModules.nixos_apps_blackmesa = {pkgs,...}: {
+            imports = with self.nixosModules; [
+        steam];
       environment.systemPackages = with pkgs; [
         qemu
         kicad

@@ -13,6 +13,7 @@
       power-profile
       udiskie
       xdg
+      zsh
     ];
   };
 }

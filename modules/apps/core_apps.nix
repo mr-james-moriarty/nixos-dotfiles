@@ -1,13 +1,6 @@
 { self, pkgs, ... }:
 {
   flake.nixosModules.core_apps = { pkgs, ... }: {
-    imports = with self.nixosModules; [
-      zsh
-      fastfetch
-      ghostty
-      git
-    ];
-    
     environment.systemPackages = with pkgs; [
       bluez # bluetooth
       bluez-tools # bluetooth
@@ -20,8 +13,6 @@
       wl-clipboard # clipboard
 
       webcamoid # webcam
-      cava # audio visualizer
-      cbonsai #bonsai tree in terminal
       grim # screenshot
       slurp # screenshot
 
