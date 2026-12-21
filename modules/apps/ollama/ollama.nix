@@ -1,9 +1,10 @@
 {...}: 
 {
-     environment.systemPackages = with pkgs; [
+
+  flake.nixosModules.ollama = {pkgs,...}:{
+         environment.systemPackages = with pkgs; [
       claude-code
     ];
-  flake.nixosModules.ollama = {pkgs,...}:{
     services.ollama = {
   enable = true;
   package = pkgs.ollama-cuda;
