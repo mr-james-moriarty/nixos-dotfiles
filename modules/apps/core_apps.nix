@@ -9,7 +9,7 @@
       nautilus # file manager
       networkmanagerapplet # network gui
       feh # image viewer
-      swaybg #image backend
+      swaybg # image backend
       wl-clipboard # clipboard
 
       webcamoid # webcam

@@ -1,10 +1,10 @@
-{...}:
+{ ... }:
 {
   flake.homeModules.noctalia = {
-        programs.noctalia = {
+    programs.noctalia = {
       enable = true;
-      };
-        xdg.configFile."noctalia".source = ./noctalia-config.toml;
+    };
+    xdg.configFile."noctalia".source = ./noctalia-config.toml;
 
   };
 }

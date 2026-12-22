@@ -1,6 +1,6 @@
-{...}: 
+{ ... }:
 {
-  flake.nixosModules.zsh= {...}:{
-      programs.zsh.enable = true;
+  flake.nixosModules.zsh = { ... }: {
+    programs.zsh.enable = true;
   };
 }

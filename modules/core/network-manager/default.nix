@@ -1,6 +1,6 @@
-{pkgs,...}: 
+{ pkgs, ... }:
 {
-  flake.nixosModules.network-manager= {pkgs,...}:{
+  flake.nixosModules.network-manager = { pkgs, ... }: {
 
     networking.networkmanager.enable = true;
 

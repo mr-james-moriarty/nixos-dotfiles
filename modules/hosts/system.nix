@@ -1,6 +1,6 @@
-  {inputs,...}:
-  {
-  flake.nixosModules.system = {pkgs,...}: {
+{ inputs, ... }:
+{
+  flake.nixosModules.system = { pkgs, ... }: {
     imports = [
       /etc/nixos/hardware-configuration.nix
     ];
@@ -13,7 +13,6 @@
     ];
     programs.nix-ld.enable = true;
     system.stateVersion = "26.11";
-
 
     users.users.clemmie = {
       isNormalUser = true;

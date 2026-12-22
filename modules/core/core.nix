@@ -1,6 +1,6 @@
 { self, ... }:
 {
-  flake.nixosModules.core =  {
+  flake.nixosModules.core = {
     imports = with self.nixosModules; [
       bluetooth
       flatpak
