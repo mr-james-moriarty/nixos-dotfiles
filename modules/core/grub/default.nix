@@ -5,7 +5,8 @@
       enable = true;
       device = "nodev";
       efiSupport = true;
-splashImage = ./wallpaper/racoon_city.png;    };
+      splashImage = ./wallpaper/racoon_city.png;
+    };
     boot.loader.efi.canTouchEfiVariables = true;
   };
 }
