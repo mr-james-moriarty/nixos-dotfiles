@@ -24,7 +24,7 @@
             self.homeModules.mango
             self.homeModules.noctalia
             self.homeModules.starship
-            self.homeModules.direnvc
+            self.homeModules.direnv
           ];
 
           home.stateVersion = "26.11";

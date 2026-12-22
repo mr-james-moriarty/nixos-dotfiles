@@ -63,6 +63,7 @@
 
         exec_once = udiskie &
         exec_once = noctalia
+        monitor_rule=serial:953300A615W01,height:1080,width:1920,refresh:60,,x:1920,y:0
       '';
 
     };
