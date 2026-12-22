@@ -5,6 +5,7 @@
 ## Planning
 * fix hardware conf situation (the impurity)
 * Organize HM
+* Fix inconsistencies in docs
 ## Code
 * Fix eval warnings
-* Vscodium customize
+* Stylix customization

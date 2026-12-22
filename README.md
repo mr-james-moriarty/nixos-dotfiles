@@ -8,5 +8,6 @@ A dendritic NixOS configuration for my Lenovo Legion gaming laptop. In the futur
 # Inspiration
 * https://www.youtube.com/watch?v=-TRbzkw6Hjs
 * https://www.youtube.com/watch?v=_R1odY2EW_o&t=926s
+* https://www.youtube.com/watch?v=ljHkWgBaQWU&t=255s
 
 **AI also assisted in the development by helping find bugs. I can however without a doubt say that I understand the whole codebase so this is AI assisted**
