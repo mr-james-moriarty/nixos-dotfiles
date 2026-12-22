@@ -1,7 +1,10 @@
 # TODO
-* Organize HM
+## Documentation
 * Make a better guide to installing the codebase
 * Make a better Overview on how the codebase works
+## Planning
 * fix hardware conf situation (the impurity)
-* Custom Grub
+* Organize HM
+## Code
 * Fix eval warnings
+* Vscodium customize
