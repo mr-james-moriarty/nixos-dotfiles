@@ -3,6 +3,7 @@
   flake.homeModules.zsh = {pkgs,...}: {
 home.packages = with pkgs; [
   fastfetch
+  starship
     lsd
     bat
     any-nix-shell
@@ -15,6 +16,7 @@ home.packages = with pkgs; [
     enable = true;
     initContent = ''
       any-nix-shell zsh --info-right | source /dev/stdin
+      eval "$(starship init zsh)"
       fastfetch
     '';
 

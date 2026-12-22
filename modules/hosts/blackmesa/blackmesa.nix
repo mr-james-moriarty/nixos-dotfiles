@@ -14,9 +14,7 @@
 
         {
           home-manager.useGlobalPkgs = true;
-          home-manager.useUserPackages = true;
-            home-manager.backupFileExtension = "hm-backup";
-            
+          home-manager.useUserPackages = true;            
           home-manager.users.clemmie = {
             imports = [
                  self.homeModules.fastfetch
@@ -26,6 +24,8 @@
   self.homeModules.zsh
   self.homeModules.mango
   self.homeModules.noctalia
+  self.homeModules.starship
+  self.homeModules.direnvc
             ];
 
             home.stateVersion = "26.11";

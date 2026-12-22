@@ -14,6 +14,7 @@
       udiskie
       xdg
       zsh
+      gnome-keyring
     ];
   };
 }
