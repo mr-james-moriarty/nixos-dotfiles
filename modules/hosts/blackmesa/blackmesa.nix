@@ -25,6 +25,7 @@
             self.homeModules.noctalia
             self.homeModules.starship
             self.homeModules.direnv
+            self.homeModules.anki
           ];
 
           home.stateVersion = "26.11";

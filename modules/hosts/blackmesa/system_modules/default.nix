@@ -7,7 +7,6 @@
     environment.systemPackages = with pkgs; [
       qemu
       kicad
-      anki
       clementine
       keepassxc
       vlc
