@@ -7,7 +7,7 @@
       blueman # bluetooth gui
       pwvucontrol # audio gui
       nautilus # file manager
-      evince # pdf viewer 
+      evince # pdf viewer
       networkmanagerapplet # network gui
       feh # image viewer
       swaybg # image backend

@@ -1,7 +1,10 @@
 { ... }:
 {
   flake.homeModules.git = { pkgs, ... }: {
-    home.packages = [ pkgs.act pkgs.devenv];
+    home.packages = [
+      pkgs.act
+      pkgs.devenv
+    ];
     programs.git = {
       enable = true;
       settings = {
