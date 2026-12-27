@@ -7,6 +7,7 @@
       lsd
       bat
       any-nix-shell
+      devenv
       fortune
       cowsay
       cava # audio visualizer
@@ -17,6 +18,7 @@
       initContent = ''
         any-nix-shell zsh --info-right | source /dev/stdin
         eval "$(starship init zsh)"
+        eval "$(devenv hook zsh)"
         fastfetch
       '';
 
