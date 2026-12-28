@@ -22,7 +22,6 @@
           enabled = true;
         };
         config_version = 20;
-        hooks.wallpaper_changed = "noctalia firefox-theme install && noctalia firefox-theme update";
         lockscreen_widgets = {
           enabled = false;
           grid = {
@@ -128,29 +127,7 @@
         };
         shell = {
           app_icon_color = "on_primary";
-          avatar_path = "/home/clemmie/.wallpapers/leonpfp.jpg";
-          font_family = "IBM Plex Mono";
           screen_time_enabled = true;
-        };
-        theme = {
-          mode = "light";
-          source = "wallpaper";
-          templates = {
-            builtin_ids = [
-              "cava"
-              "gtk3"
-              "gtk4"
-              "ghostty"
-              "mango"
-              "qt"
-            ];
-            community_ids = [ "pywalfox" ];
-          };
-          wallpaper_scheme = "faithful";
-        };
-        wallpaper = {
-          directory = ".wallpapers";
-          fill_mode = "stretch";
         };
       };
     };

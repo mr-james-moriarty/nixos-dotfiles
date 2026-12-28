@@ -4,12 +4,14 @@
   flake.nixosConfigurations.blackmesa = inputs.nixpkgs.lib.nixosSystem {
     modules = [
       inputs.home-manager.nixosModules.default
+      inputs.stylix.nixosModules.stylix
 
       self.nixosModules.system
       self.nixosModules.nvidia
       self.nixosModules.core_apps
       self.nixosModules.core
       self.nixosModules.nixos_apps_blackmesa
+      self.nixosModules.stylix
 
       {
         home-manager.useGlobalPkgs = true;
@@ -24,7 +26,6 @@
             self.homeModules.mango
             self.homeModules.noctalia
             self.homeModules.starship
-            self.homeModules.direnv
             self.homeModules.anki
           ];
 
