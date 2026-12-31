@@ -7,6 +7,3 @@
 * Organize HM
 * Fix inconsistencies in docs
 ## Code
-* Fix eval warnings
-* Finalize Stylix
-* Wrappers instead of Home Manager

@@ -10,7 +10,7 @@
       clementine
       keepassxc
       vlc
-      libreoffice-fresh
+      libreoffice-stable
       git
       krita
       obs-studio

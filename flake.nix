@@ -4,7 +4,7 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     home-manager.url = "github:nix-community/home-manager/release-26.11";
-    stylix.url = "github:nix-community/stylix";
+    stylix.url = "github:nix-community/stylix/release-26.11";
 
     mangowm.url = "github:mangowm/mango";
     noctalia.url = "github:noctalia-dev/noctalia";

@@ -8,7 +8,6 @@
       alsa.enable = true;
       alsa.support32Bit = true;
       pulse.enable = true;
-      jack.enable = true;
 
       # 3. Wireplumber Settings for High-Quality Codecs and No-Lag
       wireplumber.extraConfig = {
