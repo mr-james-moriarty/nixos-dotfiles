@@ -8,4 +8,5 @@
 * Fix inconsistencies in docs
 ## Code
 * Fix eval warnings
-* Stylix customization
+* Finalize Stylix
+* Wrappers instead of Home Manager

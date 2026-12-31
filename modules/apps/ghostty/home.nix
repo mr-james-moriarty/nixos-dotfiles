@@ -12,7 +12,6 @@
         background-opacity = 0.75;
         background-blur-radius = 20;
         macos-titlebar-style = "transparent";
-        theme = "noctalia";
 
         # Window Polish
         window-padding-x = 12;

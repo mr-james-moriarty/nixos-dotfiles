@@ -11,11 +11,10 @@
         package = pkgs.ibm-plex;
         name = "IBM Plex Mono";
       };
-      targets = {
-        steam.enable = true;
-        starship.enable = true;
-        gtk.enable = true;
-        qt.enable = true;
+      cursor = {
+        package = pkgs.bibata-cursors;
+        name = "Bibata-Modern-Ice";
+        size = 24;
       };
     };
     stylix.targets.grub.enable = false;
