@@ -3,6 +3,7 @@
   flake.nixosModules.nixos_apps_blackmesa = { pkgs, ... }: {
     imports = with self.nixosModules; [
       steam
+      stylix
     ];
     environment.systemPackages = with pkgs; [
       qemu
