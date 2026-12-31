@@ -1,5 +1,5 @@
 # mr-james-moriarty's dotfiles
-![image](./assets/screenshot1.png)
+![image1](./assets/screenshot1.png)
 ![image2](./assets/screenshot2.png)
 ![image3](./assets/screenshot3.png)
 
